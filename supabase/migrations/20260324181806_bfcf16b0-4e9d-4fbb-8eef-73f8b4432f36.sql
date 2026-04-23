@@ -1,0 +1,1 @@
+ALTER TABLE public.planos_precos ADD COLUMN aluno_id uuid REFERENCES public.alunos(id) ON DELETE CASCADE DEFAULT NULL;

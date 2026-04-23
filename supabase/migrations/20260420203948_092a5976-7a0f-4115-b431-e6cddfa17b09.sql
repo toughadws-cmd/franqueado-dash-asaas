@@ -1,0 +1,1 @@
+ALTER TABLE public.reposicoes ADD COLUMN IF NOT EXISTS observacoes text NULL;

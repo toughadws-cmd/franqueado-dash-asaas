@@ -1,0 +1,1 @@
+ALTER TABLE public.provas_pendentes ADD COLUMN feedback text;

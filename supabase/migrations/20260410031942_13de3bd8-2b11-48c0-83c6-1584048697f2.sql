@@ -1,0 +1,1 @@
+ALTER TABLE public.contrato_templates ADD COLUMN socios JSONB DEFAULT '[]';

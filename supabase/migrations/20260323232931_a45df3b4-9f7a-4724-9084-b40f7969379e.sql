@@ -1,0 +1,1 @@
+ALTER TABLE provas_pendentes ADD COLUMN nota_listening numeric, ADD COLUMN nota_speaking numeric, ADD COLUMN nota_reading numeric, ADD COLUMN nota_overview numeric;

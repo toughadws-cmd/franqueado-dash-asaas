@@ -1,0 +1,1 @@
+ALTER TABLE public.feedback_administrativo ADD COLUMN IF NOT EXISTS data_ocorrencia date DEFAULT CURRENT_DATE;

@@ -1,0 +1,1 @@
+ALTER TABLE public.demandas_sistema ADD COLUMN resposta_conclusao text;

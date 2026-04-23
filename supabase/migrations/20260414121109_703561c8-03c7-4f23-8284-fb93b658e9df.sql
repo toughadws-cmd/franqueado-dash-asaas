@@ -1,0 +1,1 @@
+ALTER TABLE public.crm_webhook_tokens ADD COLUMN is_admin boolean NOT NULL DEFAULT false;

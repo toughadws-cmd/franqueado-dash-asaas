@@ -1,0 +1,1 @@
+ALTER TABLE public.escola_assinaturas ADD COLUMN mes_inicio integer NOT NULL DEFAULT 1;

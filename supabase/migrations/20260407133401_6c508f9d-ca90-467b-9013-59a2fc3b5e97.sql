@@ -1,0 +1,1 @@
+ALTER TABLE public.demandas_sistema ADD COLUMN devolutiva text;

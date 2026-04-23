@@ -1,0 +1,1 @@
+ALTER TABLE public.turmas ADD COLUMN encerrada_por uuid, ADD COLUMN encerrada_em timestamptz;

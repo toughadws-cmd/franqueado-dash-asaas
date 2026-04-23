@@ -1,0 +1,1 @@
+ALTER TABLE public.tutoriais ADD COLUMN video_url text;

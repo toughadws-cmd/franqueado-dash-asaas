@@ -1,0 +1,1 @@
+ALTER TABLE public.alunos ADD COLUMN IF NOT EXISTS data_retorno_trancamento date;

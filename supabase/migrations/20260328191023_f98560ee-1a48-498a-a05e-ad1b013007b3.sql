@@ -1,0 +1,1 @@
+ALTER TABLE matriculas ADD COLUMN is_placeholder boolean NOT NULL DEFAULT false;

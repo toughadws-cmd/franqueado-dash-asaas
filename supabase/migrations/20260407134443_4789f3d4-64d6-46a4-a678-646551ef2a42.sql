@@ -1,0 +1,1 @@
+ALTER TABLE public.conquista_premios ADD COLUMN enviado_em timestamptz;

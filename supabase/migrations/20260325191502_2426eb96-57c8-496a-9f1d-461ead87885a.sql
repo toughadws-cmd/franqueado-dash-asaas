@@ -1,0 +1,1 @@
+ALTER TABLE public.comissao_config ADD COLUMN tipo_comissao text NOT NULL DEFAULT 'valor_fixo';

@@ -1,0 +1,1 @@
+ALTER TABLE public.nps_alunos ADD COLUMN IF NOT EXISTS whatsapp_enviado_at timestamptz DEFAULT NULL;

@@ -1,0 +1,1 @@
+ALTER TYPE receita_tipo ADD VALUE IF NOT EXISTS 'renegociacao';

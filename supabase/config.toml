@@ -1,0 +1,34 @@
+project_id = "mtedtvaiwyxhqdavulqm"
+
+[functions.crm-webhook]
+verify_jwt = false
+
+[functions.admin-delete-user]
+verify_jwt = false
+
+[functions.nps-vote]
+verify_jwt = false
+
+[functions.nps-pesquisa-vote]
+verify_jwt = false
+
+[functions.create-collaborator]
+verify_jwt = false
+
+[functions.og-proposta]
+verify_jwt = false
+
+[functions.send-push-notification]
+verify_jwt = false
+
+[functions.process-notifications]
+verify_jwt = false
+
+[functions.asaas-proxy]
+verify_jwt = true
+
+[functions.asaas-webhook]
+verify_jwt = false
+
+[functions.asaas-cron-gerar-boletos]
+verify_jwt = false

@@ -1,0 +1,1 @@
+ALTER TABLE public.notificacoes_push ADD COLUMN IF NOT EXISTS url text DEFAULT NULL;

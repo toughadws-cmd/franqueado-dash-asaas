@@ -1,0 +1,1 @@
+ALTER TABLE public.turma_aulas DROP CONSTRAINT IF EXISTS turma_aulas_turma_id_step_numero_key;

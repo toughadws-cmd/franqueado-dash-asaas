@@ -1,0 +1,1 @@
+ALTER TABLE ped_unidades ADD COLUMN tipo text NOT NULL DEFAULT 'normal';
